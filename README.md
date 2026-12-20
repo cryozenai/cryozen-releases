@@ -5,7 +5,7 @@ The source repository is private; this repository carries every release's instal
 
 ## Download
 
-Pick your platform on [cryozen.ai/download](https://cryozen.ai/download), or grab an asset from the [latest release](https://github.com/shreejitverma/cryozen-releases/releases/latest):
+Pick your platform on [cryozen.ai/download](https://cryozen.ai/download), or grab an asset from the [latest release](https://github.com/cryozenai/cryozen-releases/releases/latest):
 
 | Platform | Asset |
 | --- | --- |
@@ -30,14 +30,17 @@ sha256sum -c --ignore-missing SHA256SUMS.txt
 The container image is published to GitHub Container Registry for `linux/amd64` and `linux/arm64`:
 
 ```text
-ghcr.io/shreejitverma/cryozen:latest
-ghcr.io/shreejitverma/cryozen:<version>
+ghcr.io/cryozenai/cryozen:latest
+ghcr.io/cryozenai/cryozen:<version>
 ```
+
+Images up to v1.1.0 were published under a previous path.
+If an older setup pulls an image outside `ghcr.io/cryozenai`, it is on that path, which stays frozen at v1.1.0 and pulls without an error: change it to `ghcr.io/cryozenai/cryozen` to receive updates.
 
 This repository's `docker-compose.yml` runs the full stack (CryoZen, ChromaDB, SearXNG, ntfy) from that image:
 
 ```sh
-git clone https://github.com/shreejitverma/cryozen-releases.git
+git clone https://github.com/cryozenai/cryozen-releases.git
 cd cryozen-releases
 cp .env.example .env
 docker compose up -d
