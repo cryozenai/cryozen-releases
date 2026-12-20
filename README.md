@@ -34,8 +34,8 @@ ghcr.io/cryozenai/cryozen:latest
 ghcr.io/cryozenai/cryozen:<version>
 ```
 
-Releases up to v1.1.0 were published as `ghcr.io/shreejitverma/cryozen`.
-That path stays frozen at v1.1.0 and pulls without an error, so an older setup that still names it never receives updates: point it at `ghcr.io/cryozenai/cryozen`.
+Images up to v1.1.0 were published under a previous path.
+If an older setup pulls an image outside `ghcr.io/cryozenai`, it is on that path, which stays frozen at v1.1.0 and pulls without an error: change it to `ghcr.io/cryozenai/cryozen` to receive updates.
 
 This repository's `docker-compose.yml` runs the full stack (CryoZen, ChromaDB, SearXNG, ntfy) from that image:
 
